@@ -1,0 +1,7 @@
+cosm_watch.py
+watch.log
+page.html
+ghcli/
+gh.zip
+__pycache__/
+*.pyc
